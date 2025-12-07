@@ -1,0 +1,23 @@
+Personlig Reflektion
+
+Det här projektet har varit både kul och utmanande. 
+Det känns bra att ha byggt något som faktiskt fungerar "på riktigt" med databas och allt.
+
+Utmaningar: 
+
+Det som absolut var svårast i hela uppgiften var algoritmen för balkongdörren (VG-delen). 
+Eftersom vi inte har någon sensor som säger "nu är dörren öppen", så var jag tvungen att komma på ett sätt att gissa det utifrån datan. 
+Min lösning går ut på att jag tittar på temperaturfall. 
+Jag tänkte att om temperaturen inomhus sjunker snabbt mellan två mätningar, då måste något kyla ner rummet, och då är det antagligen dörren som står öppen. 
+Att få koden att jämföra "nuvarande rad" med "föregående rad" i loopen och summera tiden var klurigt, men jag fick till det till slut.
+
+Lärdomar om Entity Framework: 
+
+Det jag framförallt tar med mig från kursen är hur Entity Framework fungerar. 
+Innan trodde jag att man var tvungen att skriva massa SQL-kod manuellt för att skapa tabeller och hämta data. 
+Men med "Code First" var det ju superenkelt. Jag behövde bara göra min klass i C#-koden, så skötte Entity Framework resten och skapade databasen åt mig. 
+Det var också häftigt att se hur man kan använda C#-kod (LINQ) för att ställa frågor till databasen istället för att skriva krångliga SQL-frågor. 
+Det gör att koden känns mycket renare och lättare att läsa.
+
+Sammanfattningsvis är jag nöjd med min insats. 
+Jag har fått en mycket bättre förståelse för hur man delar upp kod i olika lager och hur man jobbar mot en databas.

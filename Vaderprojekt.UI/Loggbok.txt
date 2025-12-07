@@ -1,0 +1,32 @@
+Loggbok
+Dag 1:
+
+Uppstart och struktur Idag började jag med projektet. 
+Jag satte upp hela strukturen i Visual Studio med de tre delarna: Core, DataAccess och UI, precis som vi lärt oss. 
+Det tog en stund att installera alla NuGet-paket (Entity Framework och CsvHelper), men det gick bra. 
+Det största jobbet idag var att få till importen av CSV-filen. 
+Det strulade lite i början med punkter och kommatecken i datan, men jag löste det med CultureInfo. 
+Nu sparas allt i databasen när man startar programmet.
+
+Dag 2:
+
+Sökningar och LINQ Idag fokuserade jag på att få ut data ur databasen. 
+Jag byggde mitt Repository och började göra metoderna för att hitta varmaste och kallaste dagarna både ute och inne. 
+Det var lite klurigt att förstå hur man använder GroupBy i LINQ för att slå ihop alla mätvärden för en dag och räkna ut medelvärdet, men när poletten trillade ner så var det väldigt smidigt. 
+Nu kan man se topplistor i konsolen.
+
+Dag 3: 
+
+Logik för mögel och årstider Nu när grunden satt började jag med logiken. 
+Jag fixade formeln för mögelrisk och sorterade listan så man ser de dagar med högst risk. 
+Sen gav jag mig på årstiderna. Att hitta när hösten och vintern kom var lite svårare eftersom man måste kolla 5 dagar framåt i tiden för varje dag. 
+Jag löste det med en loop som kollar temperaturen dag för dag. 
+Det känns som att programmet börjar bli klart nu.
+
+Dag 4: 
+
+VG-delarna och polering Idag körde jag det sista rycket för att nå VG. 
+Jag kodade funktionen för att jämföra temperaturskillnader mellan inne och ute. 
+Sen lade jag ner mycket tid på balkong-algoritmen, vilket var den svåraste biten i hela projektet. 
+Jag städade också upp koden i Program.cs så att menyn ser snygg ut och det är lätt att testa alla funktioner. 
+Nu är allt klart och fungerar som det ska.

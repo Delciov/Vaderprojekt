@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Vaderprojekt.Core/Vaderprojekt.Core.csproj" />
+  <Project Path="Vaderprojekt.DataAccess/Vaderprojekt.DataAccess.csproj" />
+  <Project Path="Vaderprojekt.UI/Vaderprojekt.UI.csproj" />
+</Solution>
